@@ -1,27 +1,35 @@
 # Analizador de dependencias
 
-Recorre componentes Intelisis y sus referencias para generar reportes de dependencias.
+Analiza referencias y dependencias entre componentes Intelisis.
 
-## Estado e historia
+## Requisitos
 
-Este repositorio conserva el código y el historial originales de **Desglouser**. Para consultar la versión consolidada, mantenida y lista para ejecutar, visita la [edición actual de Analizador de dependencias](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/AnalizadorDependencias).
+- Node.js 18 o posterior.
+- npm.
 
-La colección mantiene la historia de esta herramienta separada de las demás y evita reescribir sus commits antiguos.
-
-## Ejecutar la versión actual
-
-Clona la colección general y sigue las instrucciones de su guía:
+## Instalación y uso
 
 ```bash
-git clone https://github.com/luisangeltech/HerramientasIntelisis.git
-cd HerramientasIntelisis
+git clone https://github.com/luisangeltech/Desglouser.git
+cd Desglouser
 npm install
-npm run analizar:dependencias
+npm start
 ```
 
-La guía de la [colección completa](https://github.com/luisangeltech/HerramientasIntelisis#readme) documenta entradas, resultados y las demás herramientas. Los archivos de Testing/ se conservan como entradas; cada resultado se escribe en output/.
+También puedes ejecutar el comando con su nombre descriptivo:
 
-## Repositorio histórico
+`npm run analizar:dependencias`
 
-- [Código e historial de Desglouser](https://github.com/luisangeltech/Desglouser)
-- [Versión actual ejecutable en HerramientasIntelisis](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/AnalizadorDependencias)
+Los archivos de entrada se encuentran en `src/AnalizadorDependencias/Testing/`. Los resultados se escriben en `src/AnalizadorDependencias/output/`; las entradas no se sobrescriben.
+
+## Pruebas
+
+```bash
+npm test
+```
+
+Las pruebas usan archivos temporales y verifican que los ejemplos de entrada permanezcan intactos.
+
+## Historia
+
+Este repositorio conserva la historia original de **Desglouser** y ahora incluye una versión ejecutable autónoma. Esta herramienta también forma parte de la [colección HerramientasIntelisis](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/AnalizadorDependencias).
