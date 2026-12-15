@@ -2,6 +2,14 @@
 
 Analiza referencias y dependencias entre componentes Intelisis.
 
+## Tecnologías relevantes
+
+- **Node.js `>=18`** (CommonJS, `node:fs`, `node:path`) y runner nativo **`node --test`**
+- **JavaScript**
+- **Ramda `^0.26.1`** (composición y utilidades funcionales)
+- **iconv-lite `^0.5.2`** y **chardet `^0.8.0`** (detección y decodificación de codificaciones de archivo)
+- **Expresiones regulares** para extracción de referencias Intelisis y SQL
+
 ## Requisitos
 
 - Node.js 18 o posterior.
